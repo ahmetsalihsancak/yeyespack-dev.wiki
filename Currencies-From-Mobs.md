@@ -37,6 +37,6 @@
 
 ***
 
-**Wither** <p> 1-2 GOLD <p>
+**Wither** <p> 8-10 GOLD <p>
 ***
-**Ender Dragon** <p> 7-10 GOLD
+**Ender Dragon** <p> 10-12 GOLD
