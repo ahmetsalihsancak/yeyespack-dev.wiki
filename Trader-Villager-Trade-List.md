@@ -8,4 +8,3 @@
 16 Silver -> 64 Andesite <p>
 1 Gold -> 16 Gunpowder <p>
 2 Gold -> 1 Golden Apple <p>
-10 Gold -> 1 Enchanted Golden Apple <p>
